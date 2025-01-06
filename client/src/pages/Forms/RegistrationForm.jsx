@@ -64,7 +64,9 @@ const RegistrationForm = () => {
             console.error("Error submitting form:", error);
         }
     };
-
+    const handleNavigate=(path)=>{
+        navigate(path);
+     }
     return (
         <main>
             <div className='main-container'>
@@ -76,7 +78,12 @@ const RegistrationForm = () => {
            Switch to {switchTo === 'admin' ? 'Admin' : 'User'} {isUserLogin || location.pathname.includes('adminlogin') ? 'Login' : 'Register'}
          </button>
 
-         
+         <button
+         onClick={() => handleNavigate("/adminlogin")}
+         className="fixed top-14 right-4 bg-green-500 text-white px-4 py-2 rounded shadow-lg hover:bg-blue-600 transition"
+            >
+            Switch to Publisher SignUp
+        </button>
                 {/* Video Background */}
                 <video autoPlay loop muted id="background-video">
                     <source src={signup1} type="video/mp4" />
