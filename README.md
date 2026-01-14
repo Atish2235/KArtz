@@ -58,7 +58,8 @@ Additional tools and libraries:
 Contact
 For inquiries or feedback, contact us:
 
-Email: shivghyar538@gmail.com
-GitHub: https://github.com/shiv-1540
+Email: atishshinde2235@gmail.com
+GitHub: https://github.com/Atish2235
 
    
+
